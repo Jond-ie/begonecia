@@ -36,7 +36,7 @@ Triggr users can turn it on, off or toggle it from any button or gesture.
 
 RootHide users can also take the `_roothide_` file from [Releases](../../releases).
 
-## Light by design
+## How it's built
 
 - **Nothing on a timer.** SpringBoard decides once, when you switch apps or tap the button, and every app follows that one setting. Nothing polls in the background.
 - **No crashes, no nags.** Apps get silence, no picture and no location instead of a permission error, so they keep working.
